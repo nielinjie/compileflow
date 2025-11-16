@@ -53,11 +53,11 @@ public class ExtensionManager {
     public void init() {
         LOGGER.info("Initializing ExtensionManager with SPI and auto-scan support");
 
-        loadExtensionsFromSPI();
+//        loadExtensionsFromSPI();
 
-        if (autoScanEnabled) {
+//        if (autoScanEnabled) {
             autoScanExtensions();
-        }
+//        }
 
         sortExtensionsByPriority();
 
@@ -237,9 +237,9 @@ public class ExtensionManager {
             }
         }
 
-        if (spiExtensionCount > 0) {
+//        if (spiExtensionCount > 0) {
             LOGGER.info("Loaded {} extensions from SPI files", spiExtensionCount);
-        }
+//        }
     }
 
     /**
@@ -260,9 +260,9 @@ public class ExtensionManager {
                 registerExtensionPointsFromImplementation(clazz);
             }
 
-            if (registeredCount > 0) {
+//            if (registeredCount > 0) {
                 LOGGER.info("Auto-scanned and registered {} extension implementations", registeredCount);
-            }
+//            }
 
         } catch (Exception e) {
             LOGGER.error("Failed to auto-scan extensions: errorType={}, message={}",
@@ -378,7 +378,7 @@ public class ExtensionManager {
      * Minimal approach: directly scan common root packages, filter by annotations.
      */
     private String[] getDefaultScanPackages() {
-        return new String[]{"com.alibaba.compileflow, com.compileflow.extension"};
+        return new String[]{"com.alibaba.compileflow", "com.compileflow.extension"};
     }
 
     /**

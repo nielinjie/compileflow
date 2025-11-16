@@ -43,7 +43,8 @@ import static org.junit.jupiter.api.Assertions.*;
         "compileflow.model-type=TBBPM",
         "compileflow.parallel-compilation-enabled=true",
         "compileflow.executor.compilation-threads=4",
-        "compileflow.executor.execution-threads=8"
+        "compileflow.executor.execution-threads=8",
+        "logging.level.root=DEBUG"
 })
 @ActiveProfiles("test")
 public class BootAutoConfigIntegrationTest {

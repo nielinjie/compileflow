@@ -50,7 +50,7 @@ import java.util.zip.ZipFile;
  *
  * @author yusu
  */
-@ExtensionRealization(priority = 600)
+@ExtensionRealization(priority = 400)
 public class EcJavaCompiler implements JavaCompiler {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(EcJavaCompiler.class);

@@ -43,6 +43,7 @@ import static org.junit.jupiter.api.Assertions.*;
 @ExtendWith(SpringExtension.class)
 @ContextConfiguration(classes = ProcessEngineTestConfiguration.class)
 @DisplayName("Java Code Action Integration Tests")
+//@Disabled //TODO
 public class JavaCodeActionIntegrationTest {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(JavaCodeActionIntegrationTest.class);
